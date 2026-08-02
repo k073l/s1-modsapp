@@ -3,7 +3,7 @@ using MelonLoader;
 using ModsApp.Helpers;
 using ModsApp.Helpers.Registries;
 using ModsApp.UI.Panels;
-using S1API.Internal.Abstraction;
+using S1API.Utils;
 using S1API.UI;
 using UnityEngine;
 using UnityEngine.UI;

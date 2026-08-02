@@ -4,7 +4,7 @@ using MelonLoader.Utils;
 using ModsApp.Managers;
 using ModsApp.UI;
 using Newtonsoft.Json;
-using S1API.Internal.Abstraction;
+using S1API.Utils;
 using Semver;
 using UnityEngine;
 using UnityEngine.UI;

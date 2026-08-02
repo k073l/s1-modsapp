@@ -2,7 +2,7 @@ using MelonLoader;
 using ModsApp.Helpers;
 using ModsApp.Helpers.Registries;
 using ModsApp.UI.Input.FieldFactories;
-using S1API.Internal.Abstraction;
+using S1API.Utils;
 using S1API.UI;
 using Tomlet;
 using Tomlet.Models;

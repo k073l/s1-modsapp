@@ -1,6 +1,6 @@
 ﻿using ModsApp.Helpers;
 using ModsApp.Managers;
-using S1API.Internal.Abstraction;
+using S1API.Utils;
 using S1API.UI;
 using UnityEngine;
 using UnityEngine.UI;

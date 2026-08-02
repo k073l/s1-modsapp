@@ -1,6 +1,6 @@
 using MelonLoader;
 using ModsApp.UI.Input.FieldFactories;
-using S1API.Internal.Abstraction;
+using S1API.Utils;
 using UnityEngine;
 using UnityEngine.UI;
 

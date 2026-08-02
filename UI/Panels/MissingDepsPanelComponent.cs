@@ -23,7 +23,7 @@ public class MissingDepsPanelComponent
         new()
         {
             DependencyName = "S1API",
-            DependencyVersion = "3.0.1",
+            DependencyVersion = "3.1.3",
             DependencySuggestedUrls =
             [
                 new DependencyUrl

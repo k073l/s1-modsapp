@@ -1,7 +1,7 @@
 ﻿using System.Globalization;
 using ModsApp.Managers;
 using S1API.Input;
-using S1API.Internal.Abstraction;
+using S1API.Utils;
 using UnityEngine;
 using UnityEngine.UI;
 

@@ -4,7 +4,7 @@ using ModsApp.UI;
 using ModsApp.UI.Input.FieldFactories;
 using ModsApp.UI.Panels;
 using S1API.Input;
-using S1API.Internal.Abstraction;
+using S1API.Utils;
 using S1API.UI;
 using UnityEngine;
 using UnityEngine.EventSystems;
